@@ -5,7 +5,7 @@ Aplikasi web berbasis PHP yang memfasilitasi mahasiswa untuk mencari dan mengiku
 ## Peran & Fitur Utama
 - **Mahasiswa**: Pendaftaran akun dengan validasi email kampus (`@mhs.uinsaizu.ac.id`), pembacaan pengumuman, pencarian serta pemesanan sesi kelas, pemantauan status pembayaran, pendaftaran pengajuan menjadi tutor, serta pengelolaan profil dan password.
 - **Tutor**: Pengelolaan jadwal/sesi bimbingan (mata kuliah, materi, kuota, tarif, jadwal, dan tautan pertemuan daring), pemantauan pendaftar terverifikasi, pengelolaan saldo dan pengajuan penarikan dana, pembacaan pengumuman, serta pengelolaan biodata.
-- **Admin**: Publikasi dan pengelolaan pengumuman, verifikasi pengajuan tutor dan pembaruan *role* pengguna, pengelolaan biodata dan *role* pengguna (termasuk penggantian/reset password), verifikasi bukti pembayaran beserta pembaruan status pemesanan dan saldo tutor, pemantauan sesi kelas beserta peserta terverifikasi, serta pengelolaan penarikan saldo dan pendapatan platform.
+- **Admin**: Publikasi dan pengelolaan pengumuman, verifikasi pengajuan tutor dan pembaruan *role* pengguna, pengelolaan biodata dan *role* pengguna, verifikasi bukti pembayaran beserta pembaruan status pemesanan dan saldo tutor, pemantauan sesi kelas beserta peserta terverifikasi, serta pengelolaan penarikan saldo dan pendapatan platform.
 
 ## Teknologi yang Digunakan
 - **Backend**: PHP (PDO) & MySQL
