@@ -18,5 +18,5 @@ Aplikasi web berbasis PHP yang memfasilitasi mahasiswa untuk mencari dan mengiku
 4. Jalankan aplikasi melalui browser (contoh: `localhost/studyuk/`).
 
 ## Catatan
-- Berkas basis data di repository ini telah dibersihkan dari data pribadi pengguna asli untuk menjaga privasi.
+- Berkas basis data di repository ini telah dibersihkan dari data pribadi pengguna asli untuk menjaga privasi. Untuk keperluan pengujian, silakan gunakan kredensial akun admin yang tercantum pada berkas admin-akun.txt di repository.
 - Pada panel pengguna tersedia pilihan tema (*Light*, *Dark*, *Auto*), dan disarankan menggunakan tema **Light** agar tampilan tetap konsisten.
